@@ -4,3 +4,6 @@ Here is my documentation
 | Col1 | Col2 | Col3 | Col4 |
 ---| ---| ---| ---
 |col1 text| col2 text| col3 text|
+
+![image of a bird](https://github.com/Geoffrey-Lamptey/user-assistance-geoffrey/blob/main/Bird.jpg)
+
