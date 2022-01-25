@@ -1,6 +1,11 @@
 # Title of my document
 ## sub-Title
 Here is my documentation
+
+| column1 | column2 | column3 |column4|
+--- | --- | --- | ---
+
+
 | Col1 | Col2 | Col3 | Col4 |
 ---| ---| ---| ---
 |col1 text| col2 text| col3 text|
