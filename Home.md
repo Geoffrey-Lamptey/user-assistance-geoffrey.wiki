@@ -1,4 +1,4 @@
-# Title of my document
+![This is a bird](https://github.com/Geoffrey-Lamptey/user-assistance-geoffrey/blob/main/Bird.jpg)# Title of my document
 ## sub-Title
 Here is my documentation
 
@@ -10,5 +10,5 @@ Here is my documentation
 ---| ---| ---| ---
 |col1 text| col2 text| col3 text|
 
-![image of a bird](https://github.com/Geoffrey-Lamptey/user-assistance-geoffrey/blob/main/Bird.jpg)
+
 
