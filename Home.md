@@ -11,6 +11,6 @@ Here is my documentation
 |col1 text| col2 text| col3 text|
 
 ![This is a bird](https://github.com/Geoffrey-Lamptey/user-assistance-geoffrey/blob/main/Bird.jpg)
-
+[geoffrey.lamptey1@gmail.com](zaatey@gmail.com)
 
 
